@@ -1,0 +1,1 @@
+SELECT * FROM public."users" WHERE country ILIKE {{Select1.selectedOptionValue}} OFFSET {{Table1.pageOffset}} LIMIT {{Table1.pageSize}};
